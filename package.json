@@ -1,0 +1,17 @@
+{
+  "name": "plugin-rsc-scan-dead-import",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "vite build",
+    "control": "vite build --config vite.control.config.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-rsc": "0.5.41",
+    "dev-only-pkg": "file:./dev-only-pkg",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.1"
+  }
+}
