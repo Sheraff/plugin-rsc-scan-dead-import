@@ -1,6 +1,6 @@
 # @vitejs/plugin-rsc: the scan build resolves an `import()` in dead code
 
-Reproduction for (issue link once filed).
+Reproduction for https://github.com/vitejs/vite-plugin-react/issues/1606.
 
 Plain `@vitejs/plugin-rsc`, no framework. The RSC entry loads a debug module with `import()` in development only.
 That module imports a package that ships a `development` export only.
